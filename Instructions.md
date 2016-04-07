@@ -13,7 +13,7 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > SAVE : SAVE 1  
 > Save temp-register to register1
 
-> READ : READ 0 
+> READ : READ 0  
 > Read from register0 into temp
 
 > ADD : ADD  
