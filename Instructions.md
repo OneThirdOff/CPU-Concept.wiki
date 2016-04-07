@@ -5,8 +5,10 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > NoP : NOP
 > NoOperation, waits one cycle then resumes  
 
+
 > LOAD : LOAD 0 23  
 > Loads in to register0
+
 
 > SAVE : SAVE 1  
 > Save temp-register to register1
@@ -20,20 +22,26 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > SUB : SUB
 > Subtract register1 from register0
 
+
 > MUX : DIV
 >  Multiply register0 by register1
+
 
 > DIV : DIV
 > Divide register0 by register1
 
+
 > SHL : SHL 0 2
 > Shift register0 to the left 2 times
+
 
 > SHR : SHR 1 1
 > Shift register0 to the right 1 time
 
+
 > WAIT : WAIT
 > Wait for input (not implemented)
+
 
 > HALT : HALT
 > Halts the cpu, thus ending the program. For now the only way to exit the program.
