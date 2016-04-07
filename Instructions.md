@@ -4,8 +4,7 @@ Starting up the program loads the interpreter. From here you can enter code and 
 ## Instructions and how to use them
 > NoP : NOP
 > NoOperation, waits one cycle then resumes  
-
-
+<
 > LOAD : LOAD 0 23  
 > Loads in to register0
 
