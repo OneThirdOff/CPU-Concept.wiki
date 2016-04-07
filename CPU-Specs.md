@@ -5,12 +5,14 @@
 * 256byte program-memory
 
 ## CPU Registers
-* register0:
-* register1:
-* temp:
-* instruction:
+register0:  
+register1:  
+temp:  
+instruction:  
 
 ## CPU flags
 * Overflow:
 * Underflow:
 * Halt:
+
+## Instructionset
