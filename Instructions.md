@@ -45,3 +45,30 @@ Starting up the program loads the interpreter. From here you can enter code and 
 
 > HALT : HALT  
 > Halts the cpu, thus ending the program. For now the only way to exit the program.
+
+## Sample program
+load 0 22  
+load 1 7  
+div  
+save 0  
+halt  
+  
+run  
+
+This wil run, and you will be asked to dump registers. A yes to that question will output this:
+> Program counter: 10     Instruction: 255  
+> Adress: 0       Adress in range: True  
+> Register 0: 3dec        Register 1: 7dec        Temporary register: 3  
+> Overflow: False         Underflow: False  
+> Dumping memory:  
+> 0100:1601:0107:0702:00ff:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
+> 0000:0000:0000:0000:0000:0000:0000:0000  
+> System halted.  
+Register 0 now holds 3 (as expected), as the cpu only know whole numbers so far.
