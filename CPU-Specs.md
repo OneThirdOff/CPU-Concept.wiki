@@ -7,6 +7,7 @@
 ## CPU Registers
 register0:  
 register1:  
+adress:  
 temp:  
 counter:  
 instruction:  
