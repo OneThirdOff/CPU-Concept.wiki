@@ -8,6 +8,7 @@
 register0:  
 register1:  
 temp:  
+counter:  
 instruction:  
 
 ## CPU flags
