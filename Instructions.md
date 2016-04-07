@@ -2,7 +2,7 @@
 Starting up the program loads the interpreter. From here you can enter code and after a RUN it will run the written program.
 
 ## Instructions and how to use them
-> * NoP : NOP
+> NoP : NOP  
 > NoOperation, waits one cycle then resumes  
 
 
@@ -16,32 +16,32 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > READ : READ 0 
 > Read from register0 into temp
 
-> ADD : ADD
+> ADD : ADD  
 > Add register0 and register1, stores result into temp
 
-> SUB : SUB
+> SUB : SUB  
 > Subtract register1 from register0
 
 
-> MUX : DIV
+> MUX : DIV  
 >  Multiply register0 by register1
 
 
-> DIV : DIV
+> DIV : DIV  
 > Divide register0 by register1
 
 
-> SHL : SHL 0 2
+> SHL : SHL 0 2  
 > Shift register0 to the left 2 times
 
 
-> SHR : SHR 1 1
+> SHR : SHR 1 1  
 > Shift register0 to the right 1 time
 
 
-> WAIT : WAIT
+> WAIT : WAIT  
 > Wait for input (not implemented)
 
 
-> HALT : HALT
+> HALT : HALT  
 > Halts the cpu, thus ending the program. For now the only way to exit the program.
