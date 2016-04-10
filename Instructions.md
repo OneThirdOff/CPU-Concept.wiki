@@ -42,6 +42,8 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > WAIT : WAIT  
 > Wait for input (not implemented)
 
+> RST : RST  
+> Resets and clears the memory and registers.
 
 > HALT : HALT  
 > Halts the cpu, thus ending the program. For now the only way to exit the program.
