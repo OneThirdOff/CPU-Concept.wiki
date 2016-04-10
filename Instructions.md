@@ -5,10 +5,8 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > NoP : NOP  
 > NoOperation, waits one cycle then resumes  
 
-
 > LOAD : LOAD 23 0  
 > Loads in to register0
-
 
 > SAVE : SAVE 1  
 > Save temp-register to register1
@@ -22,22 +20,29 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > SUB : SUB  
 > Subtract register1 from register0
 
-
 > MUX : DIV  
 >  Multiply register0 by register1
-
 
 > DIV : DIV  
 > Divide register0 by register1
 
-
 > SHL : SHL 0 2  
 > Shift register0 to the left 2 times
-
 
 > SHR : SHR 1 1  
 > Shift register1 to the right 1 time
 
+> DEC : DEC 0
+> Reduces register0 by one if possible. Leaves at 0 if not.
+
+> INC : INC 0
+> Increments register1 by one if possible. Leaves at 255 if not.
+
+> CDE
+> Reduces the counter-register by one if possible. Leaves at 0 if not.
+
+> CIN
+> Increments the counter-register by one if possible. Leaves at 255 if not.
 
 > WAIT : WAIT  
 > Wait for input (not implemented)
