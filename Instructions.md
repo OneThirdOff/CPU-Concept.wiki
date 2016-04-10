@@ -32,16 +32,16 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > SHR : SHR 1 1  
 > Shift register1 to the right 1 time
 
-> DEC : DEC 0
+> DEC : DEC 0  
 > Reduces register0 by one if possible. Leaves at 0 if not.
 
-> INC : INC 0
+> INC : INC 0  
 > Increments register1 by one if possible. Leaves at 255 if not.
 
-> CDE
+> CDE  
 > Reduces the counter-register by one if possible. Leaves at 0 if not.
 
-> CIN
+> CIN  
 > Increments the counter-register by one if possible. Leaves at 255 if not.
 
 > WAIT : WAIT  
