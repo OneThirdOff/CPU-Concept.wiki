@@ -6,7 +6,7 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > NoOperation, waits one cycle then resumes  
 
 
-> LOAD : LOAD 0 23  
+> LOAD : LOAD 23 0  
 > Loads in to register0
 
 
@@ -36,7 +36,7 @@ Starting up the program loads the interpreter. From here you can enter code and 
 
 
 > SHR : SHR 1 1  
-> Shift register0 to the right 1 time
+> Shift register1 to the right 1 time
 
 
 > WAIT : WAIT  
@@ -49,8 +49,8 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > Halts the cpu, thus ending the program. For now the only way to exit the program.
 
 ## Sample program
-load 0 22  
-load 1 7  
+load 22 0  
+load 7 1  
 div  
 save 0  
 halt  
