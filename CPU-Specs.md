@@ -30,4 +30,5 @@ DIV - Divide register0 by register1
 SHL - Shift left the register  
 SHR - Shift right the register  
 WAIT - Wait for input (not implemented)  
+RST - Resets the cpu and clears the memory and registers  
 HALT - Halts the cpu  
