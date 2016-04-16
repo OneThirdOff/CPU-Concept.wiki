@@ -5,38 +5,38 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > NoP : NOP  
 > NoOperation, waits one cycle then resumes  
 
-> LOAD : LOAD 23 0  
-> Loads in to register0
+> MOV: MOV 23 A  
+> Loads in to the A-register
 
-> SAVE : SAVE 1  
-> Save temp-register to register1
+> SAVE : SAVE B  
+> Save temp-register to the B-register
 
-> READ : READ 0  
-> Read from register0 into temp
+> READ : READ A  
+> Read from the A-register into temp
 
 > ADD : ADD  
-> Add register0 and register1, stores result into temp
+> Add A and B-register, stores result into temp
 
 > SUB : SUB  
-> Subtract register1 from register0
+> Subtract A from B-register, stores result in temp
 
 > MUX : DIV  
->  Multiply register0 by register1
+>  Multiply A-register by B-register
 
 > DIV : DIV  
-> Divide register0 by register1
+> Divide A-register by B-register
 
-> SHL : SHL 0 2  
-> Shift register0 to the left 2 times
+> SHL : SHL A 2  
+> Shift A-register to the left 2 times
 
-> SHR : SHR 1 1  
-> Shift register1 to the right 1 time
+> SHR : SHR B 1  
+> Shift B-register to the right 1 time
 
-> DEC : DEC 0  
-> Reduces register0 by one if possible. Leaves at 0 if not.
+> DEC : DEC B  
+> Reduces the B-register by one if possible. Leaves at 0 if not.
 
-> INC : INC 0  
-> Increments register1 by one if possible. Leaves at 255 if not.
+> INC : INC A  
+> Increments the A-register by one if possible. Leaves at 255 if not.
 
 > CDE  
 > Reduces the counter-register by one if possible. Leaves at 0 if not.
@@ -54,10 +54,10 @@ Starting up the program loads the interpreter. From here you can enter code and 
 > Halts the cpu, thus ending the program. For now the only way to exit the program.
 
 ## Sample program
-load 22 0  
-load 7 1  
+load 22 A  
+load 7 B  
 div  
-save 0  
+save A  
 halt  
   
 run  
@@ -65,7 +65,7 @@ run
 This wil run, and you will be asked to dump registers. A yes to that question will output this:
 > Program counter: 10     Instruction: 255  
 > Adress: 0       Adress in range: True  
-> Register 0: 3dec        Register 1: 7dec        Temporary register: 3  
+> A: 3dec         B: 7dec        Temporary register: 3  
 > Overflow: False         Underflow: False  
 > Dumping memory:  
 > 0100:1601:0107:0702:00ff:0000:0000:0000:0000:0000:0000:0000:0000:0000:0000  
